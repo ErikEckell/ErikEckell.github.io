@@ -8,7 +8,13 @@
     <body>
         <h1>Erik Eckell</h1>
         <p>Me llamo erik eckell y estoy cursando la carrera de Ingenieria Civil en Ciencias de la Computación desde el año 2022.</p>
-        <a href="https://github.com/ErikEckell" target="_blank">Mi GitHub</a><br><br>
+        <a href="https://github.com/ErikEckell" target="_blank">Mi GitHub</a>
+        <p>Siempre he sido cercano a la tecnología y a los videojuegos siendo esto una razón importante al momento de elegir esta carrera. También me gustan mucho los juegos de mesa siendo <a href="https://unstablegames.com/" target="_blank">"Unstable Games"</a> uno de mis compañias favoritas de juegos de mesa. Su ultimo juego se llama Twisted Cryptids y aparecen personajes como moth man y el monstruo del lago ness.</p>
+        <img src="tc.jpg" alt="Foto portada Twisted Cryptids" width="200">
+        <p>A continuación escribe algo que quieras agregar en mi pagina:</p>
+        <p id="presentacion"></p>
+        <input type="text" id="nuevoTexto" placeholder="Escribe un nuevo texto">
+        <button onclick="cambiarTexto()">Enviar!</button>
         <table border="1">
             <tr>
                 <th>Habilidad</th>
@@ -54,6 +60,12 @@
                 <td>Español</td>
                 <td>Nativo</td>
             </tr>
-        </table>
+        </table><br><br><br><br>
+        <script>
+            function cambiarTexto() {
+                var nuevo = document.getElementById('nuevoTexto').value;
+                document.getElementById('presentacion').textContent += " "+nuevo;
+            }
+        </script>
     </body>
 </html>
