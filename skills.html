@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  try {
+    var lang = localStorage.getItem("site-lang") || "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang);
+  } catch (e) {}
+})();
+</script>
+<title>Skills — Erik Eckell</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Technical skills of Erik Eckell — programming languages, frameworks, databases, tools, and areas of interest.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f3864'/%3E%3Ctext x='50' y='68' font-size='55' font-family='Segoe UI, sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Erik Eckell</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" class="nav-link">
+        <span class="i18n-en">Home</span><span class="i18n-es">Inicio</span>
+      </a>
+      <a href="about.html" class="nav-link">
+        <span class="i18n-en">About Me</span><span class="i18n-es">Sobre Mí</span>
+      </a>
+      <a href="experience.html" class="nav-link">
+        <span class="i18n-en">Experience</span><span class="i18n-es">Experiencia</span>
+      </a>
+      <a href="education.html" class="nav-link">
+        <span class="i18n-en">Education</span><span class="i18n-es">Educación</span>
+      </a>
+      <a href="projects.html" class="nav-link">
+        <span class="i18n-en">Projects</span><span class="i18n-es">Proyectos</span>
+      </a>
+      <a href="skills.html" class="nav-link active" aria-current="page">
+        <span class="i18n-en">Skills</span><span class="i18n-es">Habilidades</span>
+      </a>
+    </nav>
+    <div class="header-actions">
+      <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+        <span class="i18n-en">ES</span><span class="i18n-es">EN</span>
+      </button>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page">
+    <h1 class="page-title">
+      <span class="i18n-en">Technical Skills</span>
+      <span class="i18n-es">Habilidades Técnicas</span>
+    </h1>
+    <p class="page-subtitle i18n-en">Languages, frameworks, and tools I use to build software.</p>
+    <p class="page-subtitle i18n-es">Lenguajes, frameworks y herramientas que utilizo para construir software.</p>
+
+    <div class="skill-group">
+      <h2><span class="i18n-en">Programming Languages</span><span class="i18n-es">Lenguajes de Programación</span></h2>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">Ruby</span>
+        <span class="skill-tag">SQL</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h2><span class="i18n-en">Frameworks &amp; Libraries</span><span class="i18n-es">Frameworks y Librerías</span></h2>
+      <div class="skill-tags">
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">FastAPI</span>
+        <span class="skill-tag">Django</span>
+        <span class="skill-tag">Ruby on Rails</span>
+        <span class="skill-tag">PyTorch</span>
+        <span class="skill-tag">MUI</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h2><span class="i18n-en">Databases</span><span class="i18n-es">Bases de Datos</span></h2>
+      <div class="skill-tags">
+        <span class="skill-tag">PostgreSQL</span>
+        <span class="skill-tag">MySQL</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h2><span class="i18n-en">Tools</span><span class="i18n-es">Herramientas</span></h2>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">Docker</span>
+        <span class="skill-tag">Linux</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h2><span class="i18n-en">Areas of Interest</span><span class="i18n-es">Áreas de Interés</span></h2>
+      <div class="skill-tags">
+        <span class="skill-tag i18n-en">Software Engineering</span>
+        <span class="skill-tag i18n-es">Ingeniería de Software</span>
+        <span class="skill-tag i18n-en">Cybersecurity</span>
+        <span class="skill-tag i18n-es">Ciberseguridad</span>
+        <span class="skill-tag i18n-en">Artificial Intelligence</span>
+        <span class="skill-tag i18n-es">Inteligencia Artificial</span>
+        <span class="skill-tag">Machine Learning</span>
+        <span class="skill-tag">Cloud Computing</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h2><span class="i18n-en">Spoken Languages</span><span class="i18n-es">Idiomas</span></h2>
+      <div class="skill-tags">
+        <span class="skill-tag i18n-en">Spanish (Native)</span>
+        <span class="skill-tag i18n-es">Español (Nativo)</span>
+        <span class="skill-tag i18n-en">English (C1)</span>
+        <span class="skill-tag i18n-es">Inglés (C1)</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-contact">
+      <a href="mailto:epeckell@miuandes.cl">epeckell@miuandes.cl</a>
+      <span class="sep">|</span>
+      <a href="tel:+56993385579">+56 9 9338 5579</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/ErikEckell" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/erikeckellv" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="sep">|</span>
+      <span>Santiago, Chile</span>
+    </p>
+    <p class="footer-copy">
+      <span class="i18n-en">&copy; 2026 Erik Eckell.</span>
+      <span class="i18n-es">&copy; 2026 Erik Eckell.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

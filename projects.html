@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  try {
+    var lang = localStorage.getItem("site-lang") || "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang);
+  } catch (e) {}
+})();
+</script>
+<title>Projects — Erik Eckell</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Selected projects by Erik Eckell — computer vision, data structures, and full-stack applications, with links to source code on GitHub.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f3864'/%3E%3Ctext x='50' y='68' font-size='55' font-family='Segoe UI, sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Erik Eckell</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" class="nav-link">
+        <span class="i18n-en">Home</span><span class="i18n-es">Inicio</span>
+      </a>
+      <a href="about.html" class="nav-link">
+        <span class="i18n-en">About Me</span><span class="i18n-es">Sobre Mí</span>
+      </a>
+      <a href="experience.html" class="nav-link">
+        <span class="i18n-en">Experience</span><span class="i18n-es">Experiencia</span>
+      </a>
+      <a href="education.html" class="nav-link">
+        <span class="i18n-en">Education</span><span class="i18n-es">Educación</span>
+      </a>
+      <a href="projects.html" class="nav-link active" aria-current="page">
+        <span class="i18n-en">Projects</span><span class="i18n-es">Proyectos</span>
+      </a>
+      <a href="skills.html" class="nav-link">
+        <span class="i18n-en">Skills</span><span class="i18n-es">Habilidades</span>
+      </a>
+    </nav>
+    <div class="header-actions">
+      <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+        <span class="i18n-en">ES</span><span class="i18n-es">EN</span>
+      </button>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page">
+    <h1 class="page-title">
+      <span class="i18n-en">Relevant Projects</span>
+      <span class="i18n-es">Proyectos Destacados</span>
+    </h1>
+    <p class="page-subtitle i18n-en">A selection of academic and personal projects, all with source available on GitHub.</p>
+    <p class="page-subtitle i18n-es">Una selección de proyectos académicos y personales, todos con el código disponible en GitHub.</p>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-title">
+            <span class="i18n-en">Check Amount Recognition</span>
+            <span class="i18n-es">Reconocimiento de Montos en Cheques</span>
+            <a href="https://github.com/ErikEckell/cheque_amount_recognizer" target="_blank" rel="noopener">(GitHub)</a>
+          </span>
+        </div>
+        <p class="project-subtitle i18n-en">Computer Vision and Artificial Intelligence Project</p>
+        <p class="project-subtitle i18n-es">Proyecto de Visión por Computador e Inteligencia Artificial</p>
+        <ul class="project-details">
+          <li>
+            <span class="i18n-en">Developed for the university's Artificial Intelligence course, in a two-person team, a pipeline for recognizing handwritten amounts on checks, contributing 70% of the project.</span>
+            <span class="i18n-es">Desarrollado para el curso de Inteligencia Artificial de la universidad, en pareja, un pipeline de reconocimiento de montos escritos en cheques, realizando el 70% del proyecto.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Started with a public synthetic-checks dataset of 10,000 images, but switched to a cleaner 1,000-image subset after the larger one proved too slow to load given our time constraints and had messy, unordered bounding-box labels with no clear pattern for matching them back to their images.</span>
+            <span class="i18n-es">Comenzamos con un dataset público de cheques sintéticos de 10.000 imágenes, pero cambiamos a un subconjunto más limpio de 1.000 imágenes después de que el más grande resultara demasiado lento de cargar dado el tiempo disponible, y tuviera bounding boxes desordenados y sin un patrón claro para asociarlos a su imagen correspondiente.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Used a pre-trained YOLOv8n model and a fallback heuristic to generate bounding boxes as pseudo-labels for fine-tuning the last block of DINOv2 ViT-S/14, followed by a Transformer Encoder designed from scratch for character recognition — designing this encoder was the main technical challenge of the project.</span>
+            <span class="i18n-es">Utilizamos un modelo YOLOv8n pre-entrenado y una heurística de respaldo para generar bounding boxes como pseudo-labels para el fine-tuning del último bloque de DINOv2 ViT-S/14, seguido de un Transformer Encoder diseñado desde cero para el reconocimiento de caracteres — diseñar este encoder fue el principal desafío técnico del proyecto.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Achieved an IoU of 0.92 for amount-region detection; when evaluated with correctly cropped inputs, the recognizer achieved 96.50% Exact Match and 0.13% CER. The project remains a working demo rather than a deployed product.</span>
+            <span class="i18n-es">Alcanzamos un IoU de 0.92 en la detección de la región del monto; evaluado con recortes correctos como entrada, el reconocedor obtuvo 96.50% de Exact Match y 0.13% de CER. El proyecto quedó como una demo funcional, no como un producto desplegado.</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-title">
+            <span class="i18n-en">Balanced Tree Evaluation</span>
+            <span class="i18n-es">Evaluación de Árboles Balanceados</span>
+            <a href="https://github.com/ErikEckell/balanced_trees_evaluation" target="_blank" rel="noopener">(GitHub)</a>
+          </span>
+        </div>
+        <p class="project-subtitle i18n-en">Course Project — Data Structures and Algorithms (C++)</p>
+        <p class="project-subtitle i18n-es">Proyecto de curso — Estructuras de Datos y Algoritmos (C++)</p>
+        <ul class="project-details">
+          <li>
+            <span class="i18n-en">Developed for the Data Structures and Algorithms course: three independent, self-contained C++/CMake implementations — a plain BST, an AVL tree, and a Red-Black tree — each exposing insert, find, and an indented pretty-printer traversal.</span>
+            <span class="i18n-es">Desarrollado para el curso de Estructuras de Datos y Algoritmos: tres implementaciones independientes y autocontenidas en C++/CMake — un ABB simple, un árbol AVL y un árbol Red-Black — cada una con insert, find y un traversal con formato de impresión indentado.</span>
+          </li>
+          <li>
+            <span class="i18n-en">The AVL tree tracks per-node subtree heights and rebalances through the four classic rotation cases (left-left, right-right, left-right, right-left); the Red-Black tree tracks node color and models rebalancing as six cases covering recoloring and the four rotation scenarios, always restoring the root to black.</span>
+            <span class="i18n-es">El árbol AVL registra la altura de los subárboles en cada nodo y se rebalancea mediante los cuatro casos clásicos de rotación (izquierda-izquierda, derecha-derecha, izquierda-derecha, derecha-izquierda); el árbol Red-Black registra el color de cada nodo y modela el rebalanceo en seis casos que cubren el recoloreo y los cuatro escenarios de rotación, restaurando siempre el color negro en la raíz.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Implemented a self-balancing Red-Black tree in C++ (6 rotation/recoloring cases) and empirically evaluated its construction and search performance against the BST and AVL trees on datasets of up to 33 million (2^25) keys.</span>
+            <span class="i18n-es">Implementé un árbol Red-Black autobalanceado en C++ (6 casos de rotación/re-coloreo) y evalué empíricamente su desempeño en construcción y búsqueda frente a ABB/AVL sobre conjuntos de hasta 33 millones (2^25) de llaves.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Benchmarked bulk insertion and search for 1,000 random queries separately, using std::chrono::high_resolution_clock at nanosecond resolution, across growing key-file sizes to compare how construction and search time scale for each structure.</span>
+            <span class="i18n-es">Medí por separado el tiempo de inserción masiva y de búsqueda de 1.000 consultas aleatorias, usando std::chrono::high_resolution_clock con resolución de nanosegundos, sobre conjuntos de llaves de tamaño creciente, para comparar cómo escala el tiempo de construcción y búsqueda en cada estructura.</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-title">
+            OutfitLab
+            <a href="https://github.com/ErikEckell/OutfitLab" target="_blank" rel="noopener">(GitHub)</a>
+          </span>
+        </div>
+        <p class="project-subtitle i18n-en">Full-Stack Wardrobe Management and Recommendation Platform</p>
+        <p class="project-subtitle i18n-es">Plataforma Full-Stack de Gestión y Recomendación de Vestuario</p>
+        <ul class="project-details">
+          <li>
+            <span class="i18n-en">Developed for the Software Engineering course (second semester, 2025); collaborated in a team of 8 and reached a fully functional end-to-end application, though it was never deployed.</span>
+            <span class="i18n-es">Desarrollado para el curso de Ingeniería de Software (segundo semestre de 2025); colaboré en un equipo de 8 personas y llegamos a una aplicación completamente funcional de punta a punta, aunque nunca se desplegó.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Developed approximately one-third of the React frontend, focused mainly on the digital wardrobe and the camera-based clothing upload flow; the rest of my contributions were smaller, simpler changes across the app.</span>
+            <span class="i18n-es">Desarrollé aproximadamente un tercio del frontend en React, enfocado principalmente en el closet digital y el flujo de subida de prendas mediante cámara; el resto de mis aportes fueron cambios menores y más simples en el resto de la aplicación.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Outfit recommendations were AI-driven, developed by other teammates. On the Python/Django backend — built by the rest of the team — my contribution was minimal and specific, such as the endpoint that returns the available styles for the manual style selector shown when adding a clothing item.</span>
+            <span class="i18n-es">Las recomendaciones de outfits funcionaban mediante IA, desarrollada por otros integrantes del equipo. En el backend en Python/Django — construido por el resto del equipo — mi aporte fue mínimo y puntual, como el endpoint que entrega los estilos disponibles para el selector manual de estilo al agregar una prenda.</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-title">
+            FitChallenge
+            <a href="https://github.com/ErikEckell/FitChallenge" target="_blank" rel="noopener">(GitHub)</a>
+          </span>
+        </div>
+        <p class="project-subtitle i18n-en">Sports Challenge Platform — Ruby on Rails</p>
+        <p class="project-subtitle i18n-es">Plataforma de Desafíos Deportivos — Ruby on Rails</p>
+        <ul class="project-details">
+          <li>
+            <span class="i18n-en">Developed for the Web Technologies course (second semester, 2025); individually built a full-stack web application using Ruby on Rails and PostgreSQL, running locally without a live deployment.</span>
+            <span class="i18n-es">Desarrollado para el curso de Tecnologías Web (segundo semestre de 2025); construí individualmente una aplicación web full-stack con Ruby on Rails y PostgreSQL, ejecutada solo localmente, sin despliegue.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Implemented authentication and role-based authorization for two user types: regular users and content-creator users who could create challenges. A challenge required completing a set of exercises to be finished, and users earned achievements as they made progress toward it.</span>
+            <span class="i18n-es">Implementé autenticación y autorización basada en roles para dos tipos de usuario: usuarios normales y usuarios creadores de contenido, quienes podían crear desafíos. Un desafío requería completar un conjunto de ejercicios para darse por terminado, y los usuarios iban obteniendo logros a medida que avanzaban.</span>
+          </li>
+          <li>
+            <span class="i18n-en">The main technical challenge was designing how to automatically grant achievements to users based on the goals they had reached while progressing through challenges.</span>
+            <span class="i18n-es">El principal desafío técnico fue diseñar la forma de otorgar logros automáticamente a los usuarios según los objetivos que iban alcanzando durante los desafíos.</span>
+          </li>
+          <li>
+            <span class="i18n-en">Implemented CRUD operations and management of users, challenges, exercises, and progress records.</span>
+            <span class="i18n-es">Implementé operaciones CRUD y la gestión de usuarios, desafíos, ejercicios y registros de progreso.</span>
+          </li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-contact">
+      <a href="mailto:epeckell@miuandes.cl">epeckell@miuandes.cl</a>
+      <span class="sep">|</span>
+      <a href="tel:+56993385579">+56 9 9338 5579</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/ErikEckell" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/erikeckellv" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="sep">|</span>
+      <span>Santiago, Chile</span>
+    </p>
+    <p class="footer-copy">
+      <span class="i18n-en">&copy; 2026 Erik Eckell.</span>
+      <span class="i18n-es">&copy; 2026 Erik Eckell.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

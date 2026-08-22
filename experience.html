@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  try {
+    var lang = localStorage.getItem("site-lang") || "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang);
+  } catch (e) {}
+})();
+</script>
+<title>Experience — Erik Eckell</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional experience of Erik Eckell — Full-Stack Developer at Ventus Corredores de Seguros and Teaching Assistant at Universidad de los Andes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f3864'/%3E%3Ctext x='50' y='68' font-size='55' font-family='Segoe UI, sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Erik Eckell</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" class="nav-link">
+        <span class="i18n-en">Home</span><span class="i18n-es">Inicio</span>
+      </a>
+      <a href="about.html" class="nav-link">
+        <span class="i18n-en">About Me</span><span class="i18n-es">Sobre Mí</span>
+      </a>
+      <a href="experience.html" class="nav-link active" aria-current="page">
+        <span class="i18n-en">Experience</span><span class="i18n-es">Experiencia</span>
+      </a>
+      <a href="education.html" class="nav-link">
+        <span class="i18n-en">Education</span><span class="i18n-es">Educación</span>
+      </a>
+      <a href="projects.html" class="nav-link">
+        <span class="i18n-en">Projects</span><span class="i18n-es">Proyectos</span>
+      </a>
+      <a href="skills.html" class="nav-link">
+        <span class="i18n-en">Skills</span><span class="i18n-es">Habilidades</span>
+      </a>
+    </nav>
+    <div class="header-actions">
+      <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+        <span class="i18n-en">ES</span><span class="i18n-es">EN</span>
+      </button>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page">
+    <h1 class="page-title">
+      <span class="i18n-en">Professional Experience</span>
+      <span class="i18n-es">Experiencia Profesional</span>
+    </h1>
+    <p class="page-subtitle i18n-en">Roles where I've built and maintained production software.</p>
+    <p class="page-subtitle i18n-es">Roles en los que he construido y mantenido software en producción.</p>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Full-Stack Developer</span>
+        <span class="entry-date">
+          <span class="i18n-en">Dec. 2025 – Present</span>
+          <span class="i18n-es">Dic. 2025 – Actualidad</span>
+        </span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">Ventus Corredores de Seguros</span>
+        <span class="entry-location">Santiago, Chile</span>
+      </div>
+      <ul class="entry-details">
+        <li>
+          <span class="i18n-en">Build and maintain the internal platform used to manage the entire operation of the insurance brokerage — claims, policies, clients, deals, prospects, requests, and payments — replacing manual, spreadsheet-based processes across the company.</span>
+          <span class="i18n-es">Construyo y mantengo la plataforma interna utilizada para gestionar toda la operación de la corredora de seguros — siniestros, pólizas, clientes, tratos, prospectos, solicitudes y pagos — reemplazando procesos manuales basados en planillas en toda la empresa.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Since January 2026, shipped improvements to the file management system, a client-facing document request flow, and automatic email notifications triggered by key actions such as claim creation.</span>
+          <span class="i18n-es">Desde enero de 2026, entregué mejoras al sistema de gestión de archivos, un flujo para solicitar documentos a los clientes desde la intranet, y el envío automático de correos según acciones clave como la creación de siniestros.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Automated the generation of Excel templates for proposing deals, eliminating a recurring manual task, along with several other fixes addressing medium-risk issues across the platform.</span>
+          <span class="i18n-es">Automaticé la generación de plantillas de Excel para proponer tratos, eliminando un trabajo manual recurrente, junto con otras correcciones de problemas de riesgo medio a lo largo de la plataforma.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Developed approximately 90% of a new intranet built with React, MUI, FastAPI, and PostgreSQL for approximately 150 active clients, working in a two-person team with my manager as the lead full-stack developer. Personally built every module (policies, organizations, claims, etc.) with the claims module being the most complex due to its extensive relationships with the rest of the system.</span>
+          <span class="i18n-es">Desarrollé aproximadamente el 90% de una nueva intranet construida con React, MUI, FastAPI y PostgreSQL para aproximadamente 150 clientes vigentes, trabajando en un equipo de 2 personas junto a mi jefe, como desarrollador full-stack principal. Construí personalmente cada módulo (pólizas, organizaciones, siniestros, etc.) con el módulo de siniestros siendo el más complejo por sus múltiples relaciones con el resto del sistema.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Carefully designed new tables and schema changes to evolve the database over time without breaking existing functionality or the legacy data left behind by earlier iterations.</span>
+          <span class="i18n-es">Diseñé cuidadosamente nuevas tablas y cambios de esquema para evolucionar la base de datos con el tiempo sin romper la funcionalidad existente ni los datos legacy que quedaban de iteraciones anteriores.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Redesigned the file management system, replacing a flat list of files with a hierarchical, folder-based library built on a React file-management library, and integrated it with SVAR; migrated the existing ~1,500–2,000 files via a custom script with no data loss.</span>
+          <span class="i18n-es">Rediseñé el sistema de gestión de archivos, reemplazando una lista plana de archivos por una librería jerárquica basada en carpetas, construida sobre una librería de React para gestión de archivos, integrándola con SVAR; migré los ~1.500–2.000 archivos existentes mediante un script propio, sin pérdidas.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Implemented input sanitization and validation across new features and rate limiting on public endpoints such as login and password reset to mitigate abuse.</span>
+          <span class="i18n-es">Implementé sanitización y validación de entradas en nuevas funcionalidades, y rate limiting en endpoints públicos como login y reseteo de contraseña para mitigar abusos.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Replaced per-endpoint, manually duplicated authorization checks with a centralized data-access layer that performs queries while enforcing the necessary access-control rules, removing duplicated logic across the codebase.</span>
+          <span class="i18n-es">Reemplacé las validaciones de autorización manuales y duplicadas en cada endpoint por una capa centralizada de acceso a datos que realiza las queries aplicando las reglas de control de acceso necesarias, eliminando lógica duplicada del código.</span>
+        </li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-title">
+          <span class="i18n-en">Teaching Assistant</span>
+          <span class="i18n-es">Ayudante Universitario</span>
+        </span>
+        <span class="entry-date i18n-en">2025 – Present</span>
+        <span class="entry-date i18n-es">2025 – Actualidad</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">Universidad de los Andes</span>
+        <span class="entry-location">Santiago, Chile</span>
+      </div>
+      <ul class="entry-details">
+        <li>
+          <span class="i18n-en">Teaching assistant for a year and a half, rotating across Programming Paradigms, Computer Architecture, Operating Systems and Networks, and Fundamentals of Cybersecurity, working with classes of 50 students.</span>
+          <span class="i18n-es">Ayudante durante un año y medio, rotando entre Paradigmas de la Programación, Arquitectura de Computadores, Sistemas Operativos y Redes, y Fundamentos de Ciberseguridad, en cursos de 40–60 estudiantes.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Graded exams, assignments, and evaluations, and resolved student questions during exams and assessments.</span>
+          <span class="i18n-es">Corregí pruebas, tareas y evaluaciones, y resolví dudas de los estudiantes durante las evaluaciones.</span>
+        </li>
+        <li>
+          <span class="i18n-en">Reviewed course projects and assessments proposed by professors before they were assigned, suggesting possible improvements or changes, and handled re-grading requests for evaluations.</span>
+          <span class="i18n-es">Revisé proyectos y evaluaciones propuestas por los profesores antes de ser asignadas, sugiriendo posibles mejoras o cambios, y me encargué de las recorrecciones de evaluaciones.</span>
+        </li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-contact">
+      <a href="mailto:epeckell@miuandes.cl">epeckell@miuandes.cl</a>
+      <span class="sep">|</span>
+      <a href="tel:+56993385579">+56 9 9338 5579</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/ErikEckell" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/erikeckellv" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="sep">|</span>
+      <span>Santiago, Chile</span>
+    </p>
+    <p class="footer-copy">
+      <span class="i18n-en">&copy; 2026 Erik Eckell.</span>
+      <span class="i18n-es">&copy; 2026 Erik Eckell.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

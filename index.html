@@ -1,71 +1,149 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>ErikEckell</title>
-        <link rel="stylesheet" href="styles.css">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    </head>
-    <body>
-        <h1>Erik Eckell</h1>
-        <p>Me llamo erik eckell y estoy cursando la carrera de Ingenieria Civil en Ciencias de la Computación desde el año 2022.</p>
-        <a href="https://github.com/ErikEckell" target="_blank">Mi GitHub</a>
-        <p>Siempre he sido cercano a la tecnología y a los videojuegos siendo esto una razón importante al momento de elegir esta carrera. También me gustan mucho los juegos de mesa siendo <a href="https://unstablegames.com/" target="_blank">"Unstable Games"</a> uno de mis compañias favoritas de juegos de mesa. Su ultimo juego se llama Twisted Cryptids y aparecen personajes como moth man y el monstruo del lago ness.</p>
-        <img src="tc.jpg" alt="Foto portada Twisted Cryptids" width="200">
-        <p>A continuación escribe algo que quieras agregar en mi pagina:</p>
-        <p id="presentacion"></p>
-        <input type="text" id="nuevoTexto" placeholder="Escribe un nuevo texto">
-        <button onclick="cambiarTexto()">Enviar!</button>
-        <table border="1">
-            <tr>
-                <th>Habilidad</th>
-                <th>Nivel</th>
-            </tr>
-            <tr>
-                <td>Python</td>
-                <td>Avanzado</td>
-            </tr>
-            <tr>
-                <td>Javascript</td>
-                <td>Avanzado</td>
-            </tr>
-            <tr>
-                <td>HTML/CSS</td>
-                <td>Avanzado</td>
-            </tr>
-            <tr>
-                <td>Git</td>
-                <td>Básico</td>
-            </tr>
-            <tr>
-                <td>Excel</td>
-                <td>Avanzado</td>
-            </tr>
-            <tr>
-                <td>SQL</td>
-                <td>Avanzado</td>
-            </tr>
-            <tr>
-                <td>Ruby</td>
-                <td>Básico</td>
-            </tr>
-            <tr>
-                <td>Java</td>
-                <td>Avanzado</td>
-            </tr>
-            <tr>
-                <td>Inglés</td>
-                <td>Experto</td>
-            </tr>
-            <tr>
-                <td>Español</td>
-                <td>Nativo</td>
-            </tr>
-        </table><br><br><br><br>
-        <script>
-            function cambiarTexto() {
-                var nuevo = document.getElementById('nuevoTexto').value;
-                document.getElementById('presentacion').textContent += " "+nuevo;
-            }
-        </script>
-    </body>
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  try {
+    var lang = localStorage.getItem("site-lang") || "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang);
+  } catch (e) {}
+})();
+</script>
+<title>Erik Eckell</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Erik Eckell — Computer Science student and Full-Stack Developer. Portfolio, experience, education and projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f3864'/%3E%3Ctext x='50' y='68' font-size='55' font-family='Segoe UI, sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Erik Eckell</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" class="nav-link active" aria-current="page">
+        <span class="i18n-en">Home</span><span class="i18n-es">Inicio</span>
+      </a>
+      <a href="about.html" class="nav-link">
+        <span class="i18n-en">About Me</span><span class="i18n-es">Sobre Mí</span>
+      </a>
+      <a href="experience.html" class="nav-link">
+        <span class="i18n-en">Experience</span><span class="i18n-es">Experiencia</span>
+      </a>
+      <a href="education.html" class="nav-link">
+        <span class="i18n-en">Education</span><span class="i18n-es">Educación</span>
+      </a>
+      <a href="projects.html" class="nav-link">
+        <span class="i18n-en">Projects</span><span class="i18n-es">Proyectos</span>
+      </a>
+      <a href="skills.html" class="nav-link">
+        <span class="i18n-en">Skills</span><span class="i18n-es">Habilidades</span>
+      </a>
+    </nav>
+    <div class="header-actions">
+      <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+        <span class="i18n-en">ES</span><span class="i18n-es">EN</span>
+      </button>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow i18n-en">Portfolio</p>
+      <p class="eyebrow i18n-es">Portafolio</p>
+
+      <h1>Erik Pedro Demian Eckell Vasquez</h1>
+
+      <p class="tagline i18n-en">Computer Science Student &middot; Full-Stack Developer</p>
+      <p class="tagline i18n-es">Estudiante de Ingeniería Civil en Ciencias de la Computación &middot; Full-Stack Developer</p>
+
+      <p class="summary i18n-en">Computer Science student with professional experience in full-stack software development and production systems using Python, FastAPI, React, and PostgreSQL. Skilled in frontend, backend, APIs, databases, and security. Interested in software engineering, cybersecurity, artificial intelligence, and cloud computing.</p>
+      <p class="summary i18n-es">Estudiante de Ingeniería Civil en Ciencias de la Computación, con experiencia profesional en desarrollo de software full-stack y sistemas en producción utilizando Python, FastAPI, React y PostgreSQL. Experiencia en frontend, backend, APIs, bases de datos y seguridad. Interés en ingeniería de software, ciberseguridad, inteligencia artificial y cloud.</p>
+
+      <p class="contact-line">
+        <a href="mailto:epeckell@miuandes.cl">epeckell@miuandes.cl</a>
+        <span class="sep">|</span>
+        <a href="tel:+56993385579">+56 9 9338 5579</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/ErikEckell" target="_blank" rel="noopener">github.com/ErikEckell</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/erikeckellv" target="_blank" rel="noopener">linkedin.com/in/erikeckellv</a>
+        <span class="sep">|</span>
+        <span>Santiago, Chile</span>
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="experience.html">
+          <span class="i18n-en">View Experience</span><span class="i18n-es">Ver Experiencia</span>
+        </a>
+        <a class="btn btn-secondary" href="projects.html">
+          <span class="i18n-en">View Projects</span><span class="i18n-es">Ver Proyectos</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-links">
+    <div class="quick-links-grid">
+      <a class="quick-card" href="experience.html">
+        <span class="icon">💼</span>
+        <h3><span class="i18n-en">Experience</span><span class="i18n-es">Experiencia</span></h3>
+        <p class="i18n-en">Full-Stack Developer at Ventus and teaching assistant at Universidad de los Andes.</p>
+        <p class="i18n-es">Full-Stack Developer en Ventus y ayudante universitario en la Universidad de los Andes.</p>
+      </a>
+      <a class="quick-card" href="education.html">
+        <span class="icon">🎓</span>
+        <h3><span class="i18n-en">Education</span><span class="i18n-es">Educación</span></h3>
+        <p class="i18n-en">Computer Science Engineering at Universidad de los Andes, exchange at TECNUN, Spain.</p>
+        <p class="i18n-es">Ingeniería Civil en Ciencias de la Computación en la Universidad de los Andes, intercambio en TECNUN, España.</p>
+      </a>
+      <a class="quick-card" href="projects.html">
+        <span class="icon">🚀</span>
+        <h3><span class="i18n-en">Projects</span><span class="i18n-es">Proyectos</span></h3>
+        <p class="i18n-en">Computer vision, data structures, and full-stack applications.</p>
+        <p class="i18n-es">Visión por computador, estructuras de datos y aplicaciones full-stack.</p>
+      </a>
+      <a class="quick-card" href="skills.html">
+        <span class="icon">🛠️</span>
+        <h3><span class="i18n-en">Skills</span><span class="i18n-es">Habilidades</span></h3>
+        <p class="i18n-en">Python, JavaScript, React, FastAPI, PostgreSQL, and more.</p>
+        <p class="i18n-es">Python, JavaScript, React, FastAPI, PostgreSQL y más.</p>
+      </a>
+      <a class="quick-card" href="about.html">
+        <span class="icon">🎮</span>
+        <h3><span class="i18n-en">About Me</span><span class="i18n-es">Sobre Mí</span></h3>
+        <p class="i18n-en">A few fun facts beyond the résumé.</p>
+        <p class="i18n-es">Algunos datos curiosos más allá del currículum.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-contact">
+      <a href="mailto:epeckell@miuandes.cl">epeckell@miuandes.cl</a>
+      <span class="sep">|</span>
+      <a href="tel:+56993385579">+56 9 9338 5579</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/ErikEckell" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/erikeckellv" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="sep">|</span>
+      <span>Santiago, Chile</span>
+    </p>
+    <p class="footer-copy">
+      <span class="i18n-en">&copy; 2026 Erik Eckell.</span>
+      <span class="i18n-es">&copy; 2026 Erik Eckell.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
