@@ -365,6 +365,19 @@ main {
   font-size: 0.94rem;
 }
 
+.entry-subhead {
+  font-weight: 700;
+  color: var(--accent-light);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 16px 0 8px;
+}
+
+.entry-subhead:first-of-type {
+  margin-top: 2px;
+}
+
 /* ---------- projects ---------- */
 
 .project-grid {
